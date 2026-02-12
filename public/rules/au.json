@@ -1,0 +1,75 @@
+{
+  "country": "Australia",
+  "currency": "AUD",
+  "tax_year": "2024-25",
+  "sources": [
+    {
+      "title": "Australian Taxation Office - Individual Income Tax Rates 2024-25",
+      "url": "https://www.ato.gov.au/rates/individual-income-tax-rates/"
+    },
+    {
+      "title": "ATO - Superannuation Guarantee 2024-25",
+      "url": "https://www.ato.gov.au/rates/key-superannuation-rates-and-thresholds/"
+    },
+    {
+      "title": "ATO - Medicare Levy",
+      "url": "https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy"
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 18200
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "Tax-Free Threshold",
+        "base": "taxable",
+        "rate": 0.0,
+        "thresholds": [0, 18200]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 19%",
+        "base": "taxable",
+        "rate": 0.19,
+        "thresholds": [18200, 45000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 32.5%",
+        "base": "taxable",
+        "rate": 0.325,
+        "thresholds": [45000, 135000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 37%",
+        "base": "taxable",
+        "rate": 0.37,
+        "thresholds": [135000, 190000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 45%",
+        "base": "taxable",
+        "rate": 0.45,
+        "thresholds": [190000, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Medicare Levy 2%",
+        "base": "gross",
+        "rate": 0.02,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Superannuation Guarantee 11.5%",
+        "base": "gross",
+        "rate": 0.115,
+        "thresholds": [0, 999999999]
+      }
+    ]
+  }
+}

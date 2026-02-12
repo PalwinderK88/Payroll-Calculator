@@ -1,0 +1,14 @@
+{
+    "country": "United Arab Emirates",
+    "currency": "AED",
+    "tax_year": "2025",
+    "sources": [{ "title": "UAE GPSSA" }],
+    "ruleSet": {
+      "parameters": { "gov_support_private_under_20k": 0.025 },
+      "bands": [
+        { "type": "employee_contrib", "name": "GPSSA EE 11% (new regime)", "base": "gross", "rate": 0.11 },
+        { "type": "employer_contrib", "name": "GPSSA ER 15% (new regime)", "base": "gross", "rate": 0.15 }
+      ]
+    }
+  }
+  

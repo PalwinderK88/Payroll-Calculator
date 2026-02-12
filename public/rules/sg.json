@@ -1,0 +1,127 @@
+{
+  "country": "Singapore",
+  "currency": "SGD",
+  "tax_year": "2024",
+  "sources": [
+    {
+      "title": "IRAS - Individual Income Tax Rates YA 2024",
+      "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates"
+    },
+    {
+      "title": "CPF - Central Provident Fund Contribution Rates 2024",
+      "url": "https://www.cpf.gov.sg/employer/employer-obligations/how-much-cpf-contributions-to-pay"
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 20000
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "Tax-Free",
+        "base": "taxable",
+        "rate": 0.0,
+        "thresholds": [0, 20000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 2%",
+        "base": "taxable",
+        "rate": 0.02,
+        "thresholds": [20000, 30000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 3.5%",
+        "base": "taxable",
+        "rate": 0.035,
+        "thresholds": [30000, 40000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 7%",
+        "base": "taxable",
+        "rate": 0.07,
+        "thresholds": [40000, 80000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 11.5%",
+        "base": "taxable",
+        "rate": 0.115,
+        "thresholds": [80000, 120000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 15%",
+        "base": "taxable",
+        "rate": 0.15,
+        "thresholds": [120000, 160000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 18%",
+        "base": "taxable",
+        "rate": 0.18,
+        "thresholds": [160000, 200000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 19%",
+        "base": "taxable",
+        "rate": 0.19,
+        "thresholds": [200000, 240000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 19.5%",
+        "base": "taxable",
+        "rate": 0.195,
+        "thresholds": [240000, 280000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 20%",
+        "base": "taxable",
+        "rate": 0.20,
+        "thresholds": [280000, 320000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 22%",
+        "base": "taxable",
+        "rate": 0.22,
+        "thresholds": [320000, 500000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 23%",
+        "base": "taxable",
+        "rate": 0.23,
+        "thresholds": [500000, 1000000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 24%",
+        "base": "taxable",
+        "rate": 0.24,
+        "thresholds": [1000000, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "CPF Employee 20%",
+        "base": "gross",
+        "rate": 0.20,
+        "thresholds": [0, 102000]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "CPF Employer 17%",
+        "base": "gross",
+        "rate": 0.17,
+        "thresholds": [0, 102000]
+      }
+    ]
+  }
+}

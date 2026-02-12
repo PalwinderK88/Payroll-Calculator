@@ -1,0 +1,20 @@
+{
+    "country": "Germany",
+    "currency": "EUR",
+    "tax_year": "2025",
+    "sources": [{ "title": "EStG §32a 2025" }, { "title": "TK BBG 2025" }],
+    "ruleSet": {
+      "parameters": { "bmg_kv": 66150, "bmg_rv": 96600 },
+      "bands": [
+        { "type": "employee_contrib", "name": "KV EE 8.55% to BBG_KV", "base": "cap_kv", "rate": 0.0855 },
+        { "type": "employee_contrib", "name": "PV EE 1.8% to BBG_KV", "base": "cap_kv", "rate": 0.018, "notes": "+0.6% childless surcharge EE" },
+        { "type": "employee_contrib", "name": "RV EE 9.3% to BBG_RV", "base": "cap_rv", "rate": 0.093 },
+        { "type": "employee_contrib", "name": "AV EE 1.3% to BBG_RV", "base": "cap_rv", "rate": 0.013 },
+        { "type": "employer_contrib", "name": "KV ER 8.55% to BBG_KV", "base": "cap_kv", "rate": 0.0855 },
+        { "type": "employer_contrib", "name": "PV ER 1.8% to BBG_KV", "base": "cap_kv", "rate": 0.018 },
+        { "type": "employer_contrib", "name": "RV ER 9.3% to BBG_RV", "base": "cap_rv", "rate": 0.093 },
+        { "type": "employer_contrib", "name": "AV ER 1.3% to BBG_RV", "base": "cap_rv", "rate": 0.013 }
+      ]
+    }
+  }
+  

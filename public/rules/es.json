@@ -1,0 +1,21 @@
+{
+    "country": "Spain",
+    "currency": "EUR",
+    "tax_year": "2025",
+    "sources": [{ "title": "BOE 2025 cotización" }],
+    "regions": {
+      "national": {
+        "ruleSet": {
+          "bands": [
+            { "type": "employee_contrib", "name": "SS EE 6.48% to cap", "base": "cap_custom", "rate": 0.0648, "caps": [58914.0] },
+            { "type": "employer_contrib", "name": "SS ER 30.57% to cap", "base": "cap_custom", "rate": 0.3057, "caps": [58914.0] },
+            { "type": "employer_contrib", "name": "AT 1.5%", "base": "cap_custom", "rate": 0.015, "caps": [58914.0] },
+            { "type": "employee_contrib", "name": "Solidarity EE ~0.15% (> cap)", "base": "gross", "rate": 0.0015, "thresholds": [58914.0, 999999999] },
+            { "type": "employer_contrib", "name": "Solidarity ER ~0.77% (> cap)", "base": "gross", "rate": 0.0077, "thresholds": [58914.0, 999999999] }
+          ]
+        }
+      }
+    },
+    "ruleSet": { "bands": [ { "type": "income_tax", "name": "IRPF handled externally (community)", "base": "taxable", "rate": 0.0 } ] }
+  }
+  

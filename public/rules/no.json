@@ -1,0 +1,71 @@
+{
+  "country": "Norway",
+  "currency": "NOK",
+  "tax_year": "2024",
+  "sources": [
+    {
+      "title": "Skatteetaten - Tax Rates 2024",
+      "url": "https://www.skatteetaten.no/en/rates/income-tax/"
+    },
+    {
+      "title": "NAV - National Insurance Contributions",
+      "url": "https://www.nav.no/en/home/rules-and-regulations/national-insurance-contributions"
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 0
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "Income Tax 22%",
+        "base": "taxable",
+        "rate": 0.22,
+        "thresholds": [0, 292850]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 22% + Bracket Tax 1.7%",
+        "base": "taxable",
+        "rate": 0.237,
+        "thresholds": [292850, 670000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 22% + Bracket Tax 4.0%",
+        "base": "taxable",
+        "rate": 0.26,
+        "thresholds": [670000, 937900]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 22% + Bracket Tax 13.6%",
+        "base": "taxable",
+        "rate": 0.356,
+        "thresholds": [937900, 1500000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 22% + Bracket Tax 16.6%",
+        "base": "taxable",
+        "rate": 0.386,
+        "thresholds": [1500000, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "National Insurance 7.9%",
+        "base": "gross",
+        "rate": 0.079,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Employer's National Insurance 14.1%",
+        "base": "gross",
+        "rate": 0.141,
+        "thresholds": [0, 999999999]
+      }
+    ]
+  }
+}

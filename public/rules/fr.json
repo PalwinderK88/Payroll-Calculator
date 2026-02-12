@@ -1,0 +1,21 @@
+{
+    "country": "France",
+    "currency": "EUR",
+    "tax_year": "2025",
+    "sources": [{ "title": "URSSAF / impots.gouv" }],
+    "ruleSet": {
+      "bands": [
+        { "type": "employee_contrib", "name": "CSG 9.2% (98.25% base)", "base": "gross", "rate": 0.092, "notes": "Apply to 98.25% of gross" },
+        { "type": "employee_contrib", "name": "CRDS 0.5% (98.25% base)", "base": "gross", "rate": 0.005 },
+        { "type": "employer_contrib", "name": "Maladie/MMID 13%", "base": "gross", "rate": 0.13 },
+        { "type": "employer_contrib", "name": "Allocations familiales 3.5%", "base": "gross", "rate": 0.035 },
+        { "type": "employer_contrib", "name": "AT/MP 1.5%", "base": "gross", "rate": 0.015 },
+        { "type": "employer_contrib", "name": "Chômage 4.05%", "base": "gross", "rate": 0.0405 },
+        { "type": "employer_contrib", "name": "AGS 0.15%", "base": "gross", "rate": 0.0015 },
+        { "type": "employer_contrib", "name": "AGIRC-ARRCO (ER part) 8%", "base": "gross", "rate": 0.08 },
+        { "type": "employer_contrib", "name": "CSA 0.3%", "base": "gross", "rate": 0.003 },
+        { "type": "employer_contrib", "name": "FNAL/others 1%", "base": "gross", "rate": 0.01 }
+      ]
+    }
+  }
+  

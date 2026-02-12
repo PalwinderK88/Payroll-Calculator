@@ -1,0 +1,13 @@
+{
+    "country": "Portugal",
+    "currency": "EUR",
+    "tax_year": "2025",
+    "sources": [{ "title": "AT / Seg. Social" }],
+    "ruleSet": {
+      "bands": [
+        { "type": "employee_contrib", "name": "SS EE 11%", "base": "gross", "rate": 0.11 },
+        { "type": "employer_contrib", "name": "SS ER 23.75%", "base": "gross", "rate": 0.2375 }
+      ]
+    }
+  }
+  

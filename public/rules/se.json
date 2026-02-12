@@ -1,0 +1,50 @@
+{
+  "country": "Sweden",
+  "currency": "SEK",
+  "tax_year": "2024",
+  "sources": [
+    {
+      "title": "Skatteverket - Tax Rates 2024",
+      "url": "https://www.skatteverket.se/privat/skatter/arbeteochinkomst/skattetabeller.4.18e1b10334ebe8bc80005221.html"
+    },
+    {
+      "title": "Swedish Pensions Agency - Social Insurance",
+      "url": "https://www.pensionsmyndigheten.se/"
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 0
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "Municipal Tax ~32%",
+        "base": "taxable",
+        "rate": 0.32,
+        "thresholds": [0, 598500]
+      },
+      {
+        "type": "income_tax",
+        "name": "Municipal Tax 32% + State Tax 20%",
+        "base": "taxable",
+        "rate": 0.52,
+        "thresholds": [598500, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Pension Contribution 7%",
+        "base": "gross",
+        "rate": 0.07,
+        "thresholds": [0, 598500]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Social Security 31.42%",
+        "base": "gross",
+        "rate": 0.3142,
+        "thresholds": [0, 999999999]
+      }
+    ]
+  }
+}

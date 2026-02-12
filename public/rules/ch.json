@@ -1,0 +1,148 @@
+{
+  "country": "Switzerland",
+  "currency": "CHF",
+  "tax_year": "2024",
+  "sources": [
+    {
+      "title": "Swiss Federal Tax Administration - Federal Tax Rates 2024",
+      "url": "https://www.estv.admin.ch/estv/en/home/direct-federal-tax/direct-federal-tax/tarife.html"
+    },
+    {
+      "title": "AHV/IV/EO - Social Insurance Contributions",
+      "url": "https://www.ahv-iv.ch/en/Leaflets-forms/Leaflets/Social-insurance-contributions"
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 0
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "Federal Tax 0.77%",
+        "base": "taxable",
+        "rate": 0.0077,
+        "thresholds": [0, 17800]
+      },
+      {
+        "type": "income_tax",
+        "name": "Federal Tax 0.88%",
+        "base": "taxable",
+        "rate": 0.0088,
+        "thresholds": [17800, 31600]
+      },
+      {
+        "type": "income_tax",
+        "name": "Federal Tax 2.64%",
+        "base": "taxable",
+        "rate": 0.0264,
+        "thresholds": [31600, 41400]
+      },
+      {
+        "type": "income_tax",
+        "name": "Federal Tax 3.76%",
+        "base": "taxable",
+        "rate": 0.0376,
+        "thresholds": [41400, 55200]
+      },
+      {
+        "type": "income_tax",
+        "name": "Federal Tax 6.6%",
+        "base": "taxable",
+        "rate": 0.066,
+        "thresholds": [55200, 72500]
+      },
+      {
+        "type": "income_tax",
+        "name": "Federal Tax 8.8%",
+        "base": "taxable",
+        "rate": 0.088,
+        "thresholds": [72500, 78100]
+      },
+      {
+        "type": "income_tax",
+        "name": "Federal Tax 11%",
+        "base": "taxable",
+        "rate": 0.11,
+        "thresholds": [78100, 103600]
+      },
+      {
+        "type": "income_tax",
+        "name": "Federal Tax 13.2%",
+        "base": "taxable",
+        "rate": 0.132,
+        "thresholds": [103600, 134600]
+      },
+      {
+        "type": "income_tax",
+        "name": "Federal Tax 11.5%",
+        "base": "taxable",
+        "rate": 0.115,
+        "thresholds": [134600, 176000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Federal Tax 13.2%",
+        "base": "taxable",
+        "rate": 0.132,
+        "thresholds": [176000, 755200]
+      },
+      {
+        "type": "income_tax",
+        "name": "Federal Tax 11.5%",
+        "base": "taxable",
+        "rate": 0.115,
+        "thresholds": [755200, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "AHV/IV/EO 5.3%",
+        "base": "gross",
+        "rate": 0.053,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "ALV 1.1%",
+        "base": "gross",
+        "rate": 0.011,
+        "thresholds": [0, 148200]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "ALV Additional 0.5%",
+        "base": "gross",
+        "rate": 0.005,
+        "thresholds": [148200, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "AHV/IV/EO 5.3%",
+        "base": "gross",
+        "rate": 0.053,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "ALV 1.1%",
+        "base": "gross",
+        "rate": 0.011,
+        "thresholds": [0, 148200]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "ALV Additional 0.5%",
+        "base": "gross",
+        "rate": 0.005,
+        "thresholds": [148200, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "FAK 0.5%",
+        "base": "gross",
+        "rate": 0.005,
+        "thresholds": [0, 999999999]
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "country": "Finland",
+  "currency": "EUR",
+  "tax_year": "2024",
+  "sources": [
+    {
+      "title": "Vero - Tax Administration Tax Rates 2024",
+      "url": "https://www.vero.fi/en/individuals/tax-cards-and-tax-returns/tax_card/tax-percentages-and-tax-rates/"
+    },
+    {
+      "title": "Kela - Social Insurance",
+      "url": "https://www.kela.fi/web/en"
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 0
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "State Tax 12.64%",
+        "base": "taxable",
+        "rate": 0.1264,
+        "thresholds": [0, 20200]
+      },
+      {
+        "type": "income_tax",
+        "name": "State Tax 19.25%",
+        "base": "taxable",
+        "rate": 0.1925,
+        "thresholds": [20200, 29700]
+      },
+      {
+        "type": "income_tax",
+        "name": "State Tax 30.25%",
+        "base": "taxable",
+        "rate": 0.3025,
+        "thresholds": [29700, 49000]
+      },
+      {
+        "type": "income_tax",
+        "name": "State Tax 34%",
+        "base": "taxable",
+        "rate": 0.34,
+        "thresholds": [49000, 85800]
+      },
+      {
+        "type": "income_tax",
+        "name": "State Tax 44%",
+        "base": "taxable",
+        "rate": 0.44,
+        "thresholds": [85800, 999999999]
+      },
+      {
+        "type": "income_tax",
+        "name": "Municipal Tax ~20%",
+        "base": "taxable",
+        "rate": 0.20,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Pension Insurance 7.15%",
+        "base": "gross",
+        "rate": 0.0715,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Unemployment Insurance 1.5%",
+        "base": "gross",
+        "rate": 0.015,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Pension Insurance 17.35%",
+        "base": "gross",
+        "rate": 0.1735,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Unemployment Insurance 0.5%",
+        "base": "gross",
+        "rate": 0.005,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Health Insurance 1.34%",
+        "base": "gross",
+        "rate": 0.0134,
+        "thresholds": [0, 999999999]
+      }
+    ]
+  }
+}

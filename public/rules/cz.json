@@ -1,0 +1,64 @@
+{
+  "country": "Czech Republic",
+  "currency": "CZK",
+  "tax_year": "2024",
+  "sources": [
+    {
+      "title": "Ministry of Finance - Tax Rates 2024",
+      "url": "https://www.mfcr.cz/en"
+    },
+    {
+      "title": "CSSZ - Social Security Administration",
+      "url": "https://www.cssz.cz/en"
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 30840
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "Income Tax 15%",
+        "base": "taxable",
+        "rate": 0.15,
+        "thresholds": [0, 1935552]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 23%",
+        "base": "taxable",
+        "rate": 0.23,
+        "thresholds": [1935552, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Health Insurance 4.5%",
+        "base": "gross",
+        "rate": 0.045,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Social Security 6.5%",
+        "base": "gross",
+        "rate": 0.065,
+        "thresholds": [0, 2110416]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Health Insurance 9%",
+        "base": "gross",
+        "rate": 0.09,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Social Security 24.8%",
+        "base": "gross",
+        "rate": 0.248,
+        "thresholds": [0, 2110416]
+      }
+    ]
+  }
+}

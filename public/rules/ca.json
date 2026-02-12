@@ -1,0 +1,89 @@
+{
+  "country": "Canada",
+  "currency": "CAD",
+  "tax_year": "2024",
+  "sources": [
+    {
+      "title": "Canada Revenue Agency - Federal Tax Rates 2024",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/canadian-income-tax-rates-individuals-current-previous-years.html"
+    },
+    {
+      "title": "Canada Pension Plan (CPP) 2024",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html"
+    },
+    {
+      "title": "Employment Insurance (EI) 2024",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html"
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 15000
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "Federal Tax 15%",
+        "base": "taxable",
+        "rate": 0.15,
+        "thresholds": [0, 53359]
+      },
+      {
+        "type": "income_tax",
+        "name": "Federal Tax 20.5%",
+        "base": "taxable",
+        "rate": 0.205,
+        "thresholds": [53359, 106717]
+      },
+      {
+        "type": "income_tax",
+        "name": "Federal Tax 26%",
+        "base": "taxable",
+        "rate": 0.26,
+        "thresholds": [106717, 165430]
+      },
+      {
+        "type": "income_tax",
+        "name": "Federal Tax 29%",
+        "base": "taxable",
+        "rate": 0.29,
+        "thresholds": [165430, 235675]
+      },
+      {
+        "type": "income_tax",
+        "name": "Federal Tax 33%",
+        "base": "taxable",
+        "rate": 0.33,
+        "thresholds": [235675, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "CPP Employee 5.95%",
+        "base": "gross",
+        "rate": 0.0595,
+        "thresholds": [3500, 66600]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "EI Employee 1.63%",
+        "base": "gross",
+        "rate": 0.0163,
+        "thresholds": [0, 63200]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "CPP Employer 5.95%",
+        "base": "gross",
+        "rate": 0.0595,
+        "thresholds": [3500, 66600]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "EI Employer 2.28%",
+        "base": "gross",
+        "rate": 0.0228,
+        "thresholds": [0, 63200]
+      }
+    ]
+  }
+}

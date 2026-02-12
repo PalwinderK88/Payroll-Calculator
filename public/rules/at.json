@@ -1,0 +1,120 @@
+{
+  "country": "Austria",
+  "currency": "EUR",
+  "tax_year": "2024",
+  "sources": [
+    {
+      "title": "BMF - Federal Ministry of Finance Tax Rates 2024",
+      "url": "https://www.bmf.gv.at/en/topics/taxation/income-tax.html"
+    },
+    {
+      "title": "ÖGK - Austrian Health Insurance",
+      "url": "https://www.gesundheitskasse.at/"
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 0
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "Tax-Free",
+        "base": "taxable",
+        "rate": 0.0,
+        "thresholds": [0, 12816]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 20%",
+        "base": "taxable",
+        "rate": 0.20,
+        "thresholds": [12816, 20818]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 30%",
+        "base": "taxable",
+        "rate": 0.30,
+        "thresholds": [20818, 34513]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 40%",
+        "base": "taxable",
+        "rate": 0.40,
+        "thresholds": [34513, 66612]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 48%",
+        "base": "taxable",
+        "rate": 0.48,
+        "thresholds": [66612, 99266]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 50%",
+        "base": "taxable",
+        "rate": 0.50,
+        "thresholds": [99266, 1000000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 55%",
+        "base": "taxable",
+        "rate": 0.55,
+        "thresholds": [1000000, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Pension Insurance 10.25%",
+        "base": "gross",
+        "rate": 0.1025,
+        "thresholds": [0, 6060]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Health Insurance 3.87%",
+        "base": "gross",
+        "rate": 0.0387,
+        "thresholds": [0, 6060]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Unemployment Insurance 3%",
+        "base": "gross",
+        "rate": 0.03,
+        "thresholds": [0, 6060]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Pension Insurance 12.55%",
+        "base": "gross",
+        "rate": 0.1255,
+        "thresholds": [0, 6060]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Health Insurance 3.78%",
+        "base": "gross",
+        "rate": 0.0378,
+        "thresholds": [0, 6060]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Unemployment Insurance 3%",
+        "base": "gross",
+        "rate": 0.03,
+        "thresholds": [0, 6060]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Accident Insurance 1.2%",
+        "base": "gross",
+        "rate": 0.012,
+        "thresholds": [0, 999999999]
+      }
+    ]
+  }
+}

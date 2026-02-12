@@ -1,0 +1,106 @@
+{
+  "country": "Slovenia",
+  "currency": "EUR",
+  "tax_year": "2024",
+  "sources": [
+    {
+      "title": "FURS - Financial Administration 2024",
+      "url": "https://www.fu.gov.si/en/"
+    },
+    {
+      "title": "ZPIZ - Pension and Disability Insurance Institute",
+      "url": "https://www.zpiz.si/cms/"
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 4500
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "Income Tax 16%",
+        "base": "taxable",
+        "rate": 0.16,
+        "thresholds": [0, 8755]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 26%",
+        "base": "taxable",
+        "rate": 0.26,
+        "thresholds": [8755, 25750]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 33%",
+        "base": "taxable",
+        "rate": 0.33,
+        "thresholds": [25750, 51500]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 39%",
+        "base": "taxable",
+        "rate": 0.39,
+        "thresholds": [51500, 74160]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 50%",
+        "base": "taxable",
+        "rate": 0.50,
+        "thresholds": [74160, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Pension Insurance 15.5%",
+        "base": "gross",
+        "rate": 0.155,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Health Insurance 6.36%",
+        "base": "gross",
+        "rate": 0.0636,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Unemployment Insurance 0.14%",
+        "base": "gross",
+        "rate": 0.0014,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Pension Insurance 8.85%",
+        "base": "gross",
+        "rate": 0.0885,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Health Insurance 6.56%",
+        "base": "gross",
+        "rate": 0.0656,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Unemployment Insurance 0.06%",
+        "base": "gross",
+        "rate": 0.0006,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Parental Care 0.10%",
+        "base": "gross",
+        "rate": 0.001,
+        "thresholds": [0, 999999999]
+      }
+    ]
+  }
+}

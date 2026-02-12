@@ -1,0 +1,64 @@
+{
+  "country": "Belgium",
+  "currency": "EUR",
+  "tax_year": "2024",
+  "sources": [
+    {
+      "title": "SPF Finances - Tax Rates 2024",
+      "url": "https://finances.belgium.be/en/individuals/tax-return/tax-rates"
+    },
+    {
+      "title": "ONSS - Social Security Contributions",
+      "url": "https://www.socialsecurity.be/employer/instructions/dmfa/en/latest/instructions/salary/specificinstructions/contributions.html"
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 10160
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "Income Tax 25%",
+        "base": "taxable",
+        "rate": 0.25,
+        "thresholds": [0, 15200]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 40%",
+        "base": "taxable",
+        "rate": 0.40,
+        "thresholds": [15200, 26830]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 45%",
+        "base": "taxable",
+        "rate": 0.45,
+        "thresholds": [26830, 46440]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 50%",
+        "base": "taxable",
+        "rate": 0.50,
+        "thresholds": [46440, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Social Security 13.07%",
+        "base": "gross",
+        "rate": 0.1307,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Social Security 25%",
+        "base": "gross",
+        "rate": 0.25,
+        "thresholds": [0, 999999999]
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "country": "Hungary",
+  "currency": "HUF",
+  "tax_year": "2024",
+  "sources": [
+    {
+      "title": "NAV - National Tax and Customs Administration 2024",
+      "url": "https://nav.gov.hu/en"
+    },
+    {
+      "title": "Social Security Contributions",
+      "url": "https://www.nav.gov.hu/"
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 0
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "Personal Income Tax 15%",
+        "base": "taxable",
+        "rate": 0.15,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Pension Contribution 10%",
+        "base": "gross",
+        "rate": 0.10,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Health Insurance 7%",
+        "base": "gross",
+        "rate": 0.07,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Labour Market Contribution 1.5%",
+        "base": "gross",
+        "rate": 0.015,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Social Contribution Tax 13%",
+        "base": "gross",
+        "rate": 0.13,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Vocational Training Contribution 1.5%",
+        "base": "gross",
+        "rate": 0.015,
+        "thresholds": [0, 999999999]
+      }
+    ]
+  }
+}

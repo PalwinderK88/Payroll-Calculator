@@ -1,0 +1,50 @@
+{
+  "country": "Romania",
+  "currency": "RON",
+  "tax_year": "2024",
+  "sources": [
+    {
+      "title": "ANAF - National Agency for Fiscal Administration 2024",
+      "url": "https://www.anaf.ro/"
+    },
+    {
+      "title": "Casa Nationala de Pensii - Social Security",
+      "url": "https://www.cnpp.ro/"
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 0
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "Income Tax 10%",
+        "base": "taxable",
+        "rate": 0.10,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Social Security (CAS) 25%",
+        "base": "gross",
+        "rate": 0.25,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Health Insurance (CASS) 10%",
+        "base": "gross",
+        "rate": 0.10,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Work Insurance 2.25%",
+        "base": "gross",
+        "rate": 0.0225,
+        "thresholds": [0, 999999999]
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+    "country": "United States",
+    "currency": "USD",
+    "tax_year": "2025",
+    "sources": [{ "title": "IRS 2025 brackets" }, { "title": "SSA OASDI base 2025" }],
+    "regions": {
+      "federal": {
+        "ruleSet": {
+          "parameters": { "ss_wage_base": 176100 },
+          "bands": [
+            { "type": "employee_contrib", "name": "Social Security EE 6.2%", "base": "cap_custom", "rate": 0.062, "caps": [176100] },
+            { "type": "employer_contrib", "name": "Social Security ER 6.2%", "base": "cap_custom", "rate": 0.062, "caps": [176100] },
+            { "type": "employee_contrib", "name": "Medicare EE 1.45%", "base": "gross", "rate": 0.0145 },
+            { "type": "employer_contrib", "name": "Medicare ER 1.45%", "base": "gross", "rate": 0.0145 }
+          ]
+        }
+      },
+      "WA": {
+        "ruleSet": {
+          "bands": [
+            { "type": "employee_contrib", "name": "WA Cares (EE 0.58%)", "base": "gross", "rate": 0.0058 },
+            { "type": "employee_contrib", "name": "WA PFML EE (0.92% x 71.52%)", "base": "cap_custom", "rate": 0.006152, "caps": [176100] },
+            { "type": "employer_contrib", "name": "WA PFML ER (0.92% x 28.48%)", "base": "cap_custom", "rate": 0.002848, "caps": [176100] }
+          ]
+        }
+      },
+      "CA": {
+        "ruleSet": {
+          "bands": [
+            { "type": "employee_contrib", "name": "CA SDI 1.2%", "base": "gross", "rate": 0.012 },
+            { "type": "employer_contrib", "name": "CA UI ~3% to $7,000", "base": "cap_custom", "rate": 0.03, "caps": [7000] },
+            { "type": "employer_contrib", "name": "CA ETT 0.1% to $7,000", "base": "cap_custom", "rate": 0.001, "caps": [7000] }
+          ]
+        }
+      },
+      "NY": {
+        "ruleSet": {
+          "bands": [
+            { "type": "employer_contrib", "name": "NY UI+subs+RSF ~3.475% to $12,800", "base": "cap_custom", "rate": 0.03475, "caps": [12800] }
+          ]
+        }
+      },
+      "CO": {
+        "ruleSet": {
+          "bands": [
+            { "type": "income_tax", "name": "CO PIT (withholding default 4.40%)", "base": "taxable", "rate": 0.044 },
+            { "type": "employee_contrib", "name": "CO FAMLI EE 0.45%", "base": "gross", "rate": 0.0045 },
+            { "type": "employer_contrib", "name": "CO FAMLI ER 0.45%", "base": "gross", "rate": 0.0045 }
+          ]
+        }
+      }
+    },
+    "ruleSet": { "bands": [ { "type": "income_tax", "name": "Federal income tax (handled externally)", "base": "taxable", "rate": 0.0 } ] }
+  }
+  

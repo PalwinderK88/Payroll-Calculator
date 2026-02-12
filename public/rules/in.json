@@ -1,0 +1,96 @@
+{
+  "country": "India",
+  "currency": "INR",
+  "tax_year": "2024-25",
+  "sources": [
+    {
+      "title": "Income Tax Department - Tax Rates FY 2024-25",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1"
+    },
+    {
+      "title": "EPFO - Employee Provident Fund",
+      "url": "https://www.epfindia.gov.in/"
+    },
+    {
+      "title": "ESIC - Employee State Insurance",
+      "url": "https://www.esic.gov.in/"
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 300000
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "Tax-Free (New Regime)",
+        "base": "taxable",
+        "rate": 0.0,
+        "thresholds": [0, 300000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 5%",
+        "base": "taxable",
+        "rate": 0.05,
+        "thresholds": [300000, 600000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 10%",
+        "base": "taxable",
+        "rate": 0.10,
+        "thresholds": [600000, 900000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 15%",
+        "base": "taxable",
+        "rate": 0.15,
+        "thresholds": [900000, 1200000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 20%",
+        "base": "taxable",
+        "rate": 0.20,
+        "thresholds": [1200000, 1500000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 30%",
+        "base": "taxable",
+        "rate": 0.30,
+        "thresholds": [1500000, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "EPF Employee 12%",
+        "base": "gross",
+        "rate": 0.12,
+        "thresholds": [0, 180000]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "ESI Employee 0.75%",
+        "base": "gross",
+        "rate": 0.0075,
+        "thresholds": [0, 252000]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "EPF Employer 12%",
+        "base": "gross",
+        "rate": 0.12,
+        "thresholds": [0, 180000]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "ESI Employer 3.25%",
+        "base": "gross",
+        "rate": 0.0325,
+        "thresholds": [0, 252000]
+      }
+    ]
+  }
+}

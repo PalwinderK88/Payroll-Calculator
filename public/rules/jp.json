@@ -1,0 +1,117 @@
+{
+  "country": "Japan",
+  "currency": "JPY",
+  "tax_year": "2024",
+  "sources": [
+    {
+      "title": "National Tax Agency - Income Tax Rates 2024",
+      "url": "https://www.nta.go.jp/english/taxes/individual/12018.htm"
+    },
+    {
+      "title": "Japan Pension Service - Social Insurance",
+      "url": "https://www.nenkin.go.jp/international/english/index.html"
+    },
+    {
+      "title": "Ministry of Health - Health Insurance",
+      "url": "https://www.mhlw.go.jp/english/"
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 480000
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "Income Tax 5%",
+        "base": "taxable",
+        "rate": 0.05,
+        "thresholds": [0, 1950000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 10%",
+        "base": "taxable",
+        "rate": 0.10,
+        "thresholds": [1950000, 3300000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 20%",
+        "base": "taxable",
+        "rate": 0.20,
+        "thresholds": [3300000, 6950000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 23%",
+        "base": "taxable",
+        "rate": 0.23,
+        "thresholds": [6950000, 9000000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 33%",
+        "base": "taxable",
+        "rate": 0.33,
+        "thresholds": [9000000, 18000000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 40%",
+        "base": "taxable",
+        "rate": 0.40,
+        "thresholds": [18000000, 40000000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 45%",
+        "base": "taxable",
+        "rate": 0.45,
+        "thresholds": [40000000, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Health Insurance 5%",
+        "base": "gross",
+        "rate": 0.05,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Pension Insurance 9.15%",
+        "base": "gross",
+        "rate": 0.0915,
+        "thresholds": [0, 7500000]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Employment Insurance 0.6%",
+        "base": "gross",
+        "rate": 0.006,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Health Insurance 5%",
+        "base": "gross",
+        "rate": 0.05,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Pension Insurance 9.15%",
+        "base": "gross",
+        "rate": 0.0915,
+        "thresholds": [0, 7500000]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Employment Insurance 0.95%",
+        "base": "gross",
+        "rate": 0.0095,
+        "thresholds": [0, 999999999]
+      }
+    ]
+  }
+}

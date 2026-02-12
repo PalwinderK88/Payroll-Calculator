@@ -1,0 +1,68 @@
+{
+    "country": "United Kingdom",
+    "currency": "GBP",
+    "tax_year": "2025/26",
+    "sources": [
+      { "title": "HMRC: rates & thresholds 2025/26", "url": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2025-to-2026" },
+      { "title": "UK Workplace Pension", "url": "https://www.gov.uk/workplace-pensions/what-you-your-employer-and-the-government-pay" }
+    ],
+    "regions": {
+      "England": {
+        "ruleSet": {
+          "parameters": { "personal_allowance": 12570 },
+          "bands": [
+            { "type": "income_tax", "name": "PAYE 20%", "base": "taxable", "rate": 0.20, "thresholds": [0, 37700] },
+            { "type": "income_tax", "name": "PAYE 40%", "base": "taxable", "rate": 0.40, "thresholds": [37700, 125140] },
+            { "type": "income_tax", "name": "PAYE 45%", "base": "taxable", "rate": 0.45, "thresholds": [125140, 999999999] },
+            { "type": "employee_contrib", "name": "NIC EE 8% (PT→UEL)", "base": "gross", "rate": 0.08, "thresholds": [12570, 50270] },
+            { "type": "employee_contrib", "name": "NIC EE 2% (>UEL)", "base": "gross", "rate": 0.02, "thresholds": [50270, 999999999] },
+            { "type": "employer_contrib", "name": "National Insurance", "base": "gross", "rate": 0.15, "thresholds": [5000, 999999999] },
+            { "type": "employer_contrib", "name": "Pension Fund", "base": "gross", "rate": 0.03, "thresholds": [6240, 50270] }
+          ]
+        }
+      },
+      "Wales": {
+        "ruleSet": {
+          "parameters": { "personal_allowance": 12570 },
+          "bands": [
+            { "type": "income_tax", "name": "PAYE 20%", "base": "taxable", "rate": 0.20, "thresholds": [0, 37700] },
+            { "type": "income_tax", "name": "PAYE 40%", "base": "taxable", "rate": 0.40, "thresholds": [37700, 125140] },
+            { "type": "income_tax", "name": "PAYE 45%", "base": "taxable", "rate": 0.45, "thresholds": [125140, 999999999] },
+            { "type": "employee_contrib", "name": "NIC EE 8% (PT→UEL)", "base": "gross", "rate": 0.08, "thresholds": [12570, 50270] },
+            { "type": "employee_contrib", "name": "NIC EE 2% (>UEL)", "base": "gross", "rate": 0.02, "thresholds": [50270, 999999999] },
+            { "type": "employer_contrib", "name": "National Insurance", "base": "gross", "rate": 0.15, "thresholds": [5000, 999999999] },
+            { "type": "employer_contrib", "name": "Pension Fund", "base": "gross", "rate": 0.03, "thresholds": [6240, 50270] }
+          ]
+        }
+      },
+      "Scotland": {
+        "ruleSet": {
+          "parameters": { "personal_allowance": 12570 },
+          "bands": [
+            { "type": "income_tax", "name": "PAYE 20%", "base": "taxable", "rate": 0.20, "thresholds": [0, 37700] },
+            { "type": "income_tax", "name": "PAYE 40%", "base": "taxable", "rate": 0.40, "thresholds": [37700, 125140] },
+            { "type": "income_tax", "name": "PAYE 45%", "base": "taxable", "rate": 0.45, "thresholds": [125140, 999999999] },
+            { "type": "employee_contrib", "name": "NIC EE 8% (PT→UEL)", "base": "gross", "rate": 0.08, "thresholds": [12570, 50270] },
+            { "type": "employee_contrib", "name": "NIC EE 2% (>UEL)", "base": "gross", "rate": 0.02, "thresholds": [50270, 999999999] },
+            { "type": "employer_contrib", "name": "National Insurance", "base": "gross", "rate": 0.15, "thresholds": [5000, 999999999] },
+            { "type": "employer_contrib", "name": "Pension Fund", "base": "gross", "rate": 0.03, "thresholds": [6240, 50270] }
+          ]
+        }
+      },
+      "Northern Ireland": {
+        "ruleSet": {
+          "parameters": { "personal_allowance": 12570 },
+          "bands": [
+            { "type": "income_tax", "name": "PAYE 20%", "base": "taxable", "rate": 0.20, "thresholds": [0, 37700] },
+            { "type": "income_tax", "name": "PAYE 40%", "base": "taxable", "rate": 0.40, "thresholds": [37700, 125140] },
+            { "type": "income_tax", "name": "PAYE 45%", "base": "taxable", "rate": 0.45, "thresholds": [125140, 999999999] },
+            { "type": "employee_contrib", "name": "NIC EE 8% (PT→UEL)", "base": "gross", "rate": 0.08, "thresholds": [12570, 50270] },
+            { "type": "employee_contrib", "name": "NIC EE 2% (>UEL)", "base": "gross", "rate": 0.02, "thresholds": [50270, 999999999] },
+            { "type": "employer_contrib", "name": "National Insurance", "base": "gross", "rate": 0.15, "thresholds": [5000, 999999999] },
+            { "type": "employer_contrib", "name": "Pension Fund", "base": "gross", "rate": 0.03, "thresholds": [6240, 50270] }
+          ]
+        }
+      }
+    }
+  }
+  

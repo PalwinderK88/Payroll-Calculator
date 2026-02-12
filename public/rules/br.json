@@ -1,0 +1,110 @@
+{
+  "country": "Brazil",
+  "currency": "BRL",
+  "tax_year": "2024",
+  "sources": [
+    {
+      "title": "Receita Federal - Tabela Progressiva IRPF 2024",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/irpf-imposto-de-renda-pessoa-fisica"
+    },
+    {
+      "title": "INSS - Contribuição Previdenciária 2024",
+      "url": "https://www.gov.br/inss/pt-br"
+    },
+    {
+      "title": "FGTS - Fundo de Garantia",
+      "url": "https://www.fgts.gov.br/"
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 24511.92
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "Tax-Free",
+        "base": "taxable",
+        "rate": 0.0,
+        "thresholds": [0, 24511.92]
+      },
+      {
+        "type": "income_tax",
+        "name": "IRPF 7.5%",
+        "base": "taxable",
+        "rate": 0.075,
+        "thresholds": [24511.92, 33919.80]
+      },
+      {
+        "type": "income_tax",
+        "name": "IRPF 15%",
+        "base": "taxable",
+        "rate": 0.15,
+        "thresholds": [33919.80, 45012.60]
+      },
+      {
+        "type": "income_tax",
+        "name": "IRPF 22.5%",
+        "base": "taxable",
+        "rate": 0.225,
+        "thresholds": [45012.60, 55976.16]
+      },
+      {
+        "type": "income_tax",
+        "name": "IRPF 27.5%",
+        "base": "taxable",
+        "rate": 0.275,
+        "thresholds": [55976.16, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "INSS 7.5%",
+        "base": "gross",
+        "rate": 0.075,
+        "thresholds": [0, 15132.00]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "INSS 9%",
+        "base": "gross",
+        "rate": 0.09,
+        "thresholds": [15132.00, 25219.70]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "INSS 12%",
+        "base": "gross",
+        "rate": 0.12,
+        "thresholds": [25219.70, 37594.05]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "INSS 14%",
+        "base": "gross",
+        "rate": 0.14,
+        "thresholds": [37594.05, 87913.03]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "INSS Employer 20%",
+        "base": "gross",
+        "rate": 0.20,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "FGTS 8%",
+        "base": "gross",
+        "rate": 0.08,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "SAT/RAT 1-3%",
+        "base": "gross",
+        "rate": 0.02,
+        "thresholds": [0, 999999999]
+      }
+    ]
+  }
+}

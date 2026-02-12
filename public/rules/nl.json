@@ -1,0 +1,13 @@
+{
+    "country": "Netherlands",
+    "currency": "EUR",
+    "tax_year": "2025",
+    "sources": [{ "title": "Belastingdienst" }],
+    "ruleSet": {
+      "bands": [
+        { "type": "employer_contrib", "name": "Zvw 6.51% to €75,864", "base": "cap_custom", "rate": 0.0651, "caps": [75864] },
+        { "type": "employer_contrib", "name": "AWf low 2.74%", "base": "gross", "rate": 0.0274 }
+      ]
+    }
+  }
+  

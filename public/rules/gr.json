@@ -1,0 +1,71 @@
+{
+  "country": "Greece",
+  "currency": "EUR",
+  "tax_year": "2024",
+  "sources": [
+    {
+      "title": "AADE - Independent Authority for Public Revenue Tax Rates 2024",
+      "url": "https://www.aade.gr/en"
+    },
+    {
+      "title": "EFKA - Social Insurance Contributions",
+      "url": "https://www.efka.gov.gr/"
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 0
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "Income Tax 9%",
+        "base": "taxable",
+        "rate": 0.09,
+        "thresholds": [0, 10000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 22%",
+        "base": "taxable",
+        "rate": 0.22,
+        "thresholds": [10000, 20000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 28%",
+        "base": "taxable",
+        "rate": 0.28,
+        "thresholds": [20000, 30000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 36%",
+        "base": "taxable",
+        "rate": 0.36,
+        "thresholds": [30000, 40000]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 44%",
+        "base": "taxable",
+        "rate": 0.44,
+        "thresholds": [40000, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Social Security 13.87%",
+        "base": "gross",
+        "rate": 0.1387,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Social Security 22.29%",
+        "base": "gross",
+        "rate": 0.2229,
+        "thresholds": [0, 999999999]
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+    "country": "Italy",
+    "currency": "EUR",
+    "tax_year": "2025",
+    "sources": [{ "title": "Agenzia Entrate / INPS" }],
+    "ruleSet": {
+      "bands": [
+        { "type": "income_tax", "name": "IRPEF 23%", "base": "taxable", "rate": 0.23, "thresholds": [0, 28000] },
+        { "type": "income_tax", "name": "IRPEF 35%", "base": "taxable", "rate": 0.35, "thresholds": [28000, 50000] },
+        { "type": "income_tax", "name": "IRPEF 43%", "base": "taxable", "rate": 0.43, "thresholds": [50000, 999999999] },
+        { "type": "employee_contrib", "name": "INPS EE ~9.19%", "base": "gross", "rate": 0.0919 },
+        { "type": "employer_contrib", "name": "INPS ER ~23.81%", "base": "gross", "rate": 0.2381 }
+      ]
+    }
+  }
+  

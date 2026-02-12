@@ -1,0 +1,64 @@
+{
+  "country": "Croatia",
+  "currency": "EUR",
+  "tax_year": "2024",
+  "sources": [
+    {
+      "title": "Porezna Uprava - Tax Administration 2024",
+      "url": "https://www.porezna-uprava.hr/en"
+    },
+    {
+      "title": "HZMO - Croatian Pension Insurance Institute",
+      "url": "https://www.mirovinsko.hr/"
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 560
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "Income Tax 23.6%",
+        "base": "taxable",
+        "rate": 0.236,
+        "thresholds": [0, 50400]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 35.4%",
+        "base": "taxable",
+        "rate": 0.354,
+        "thresholds": [50400, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Pension Insurance I 15%",
+        "base": "gross",
+        "rate": 0.15,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Pension Insurance II 5%",
+        "base": "gross",
+        "rate": 0.05,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Pension Insurance 15%",
+        "base": "gross",
+        "rate": 0.15,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Health Insurance 16.5%",
+        "base": "gross",
+        "rate": 0.165,
+        "thresholds": [0, 999999999]
+      }
+    ]
+  }
+}

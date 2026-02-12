@@ -1,0 +1,16 @@
+{
+    "country": "Poland",
+    "currency": "PLN",
+    "tax_year": "2025",
+    "sources": [{ "title": "MF / ZUS" }],
+    "ruleSet": {
+      "parameters": { "personal_allowance": 30000 },
+      "bands": [
+        { "type": "income_tax", "name": "PIT 12%", "base": "taxable", "rate": 0.12, "thresholds": [0, 120000] },
+        { "type": "income_tax", "name": "PIT 32%", "base": "taxable", "rate": 0.32, "thresholds": [120000, 999999999] },
+        { "type": "employee_contrib", "name": "ZUS EE ~13.71%", "base": "gross", "rate": 0.1371 },
+        { "type": "employer_contrib", "name": "ZUS ER ~20.48%", "base": "gross", "rate": 0.2048 }
+      ]
+    }
+  }
+  

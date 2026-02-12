@@ -1,0 +1,57 @@
+{
+  "country": "Denmark",
+  "currency": "DKK",
+  "tax_year": "2024",
+  "sources": [
+    {
+      "title": "SKAT - Tax Rates 2024",
+      "url": "https://skat.dk/data.aspx?oid=2035568"
+    },
+    {
+      "title": "ATP - Labour Market Contributions",
+      "url": "https://www.atp.dk/"
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 49700
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "Bottom Tax 12.09%",
+        "base": "taxable",
+        "rate": 0.1209,
+        "thresholds": [0, 568900]
+      },
+      {
+        "type": "income_tax",
+        "name": "Bottom Tax 12.09% + Top Tax 15%",
+        "base": "taxable",
+        "rate": 0.2709,
+        "thresholds": [568900, 999999999]
+      },
+      {
+        "type": "income_tax",
+        "name": "Municipal Tax ~25%",
+        "base": "taxable",
+        "rate": 0.25,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "AM-bidrag 8%",
+        "base": "gross",
+        "rate": 0.08,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "ATP Contribution",
+        "base": "gross",
+        "rate": 0.01,
+        "thresholds": [0, 999999999]
+      }
+    ]
+  }
+}

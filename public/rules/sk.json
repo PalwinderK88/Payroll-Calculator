@@ -1,0 +1,127 @@
+{
+  "country": "Slovakia",
+  "currency": "EUR",
+  "tax_year": "2024",
+  "sources": [
+    {
+      "title": "Financial Administration - Tax Rates 2024",
+      "url": "https://www.financnasprava.sk/en"
+    },
+    {
+      "title": "Social Insurance Agency",
+      "url": "https://www.socpoist.sk/"
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 0
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "Income Tax 19%",
+        "base": "taxable",
+        "rate": 0.19,
+        "thresholds": [0, 44863.36]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 25%",
+        "base": "taxable",
+        "rate": 0.25,
+        "thresholds": [44863.36, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Health Insurance 4%",
+        "base": "gross",
+        "rate": 0.04,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Sickness Insurance 1.4%",
+        "base": "gross",
+        "rate": 0.014,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Pension Insurance 4%",
+        "base": "gross",
+        "rate": 0.04,
+        "thresholds": [0, 90000]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Disability Insurance 3%",
+        "base": "gross",
+        "rate": 0.03,
+        "thresholds": [0, 90000]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Unemployment Insurance 1%",
+        "base": "gross",
+        "rate": 0.01,
+        "thresholds": [0, 90000]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Health Insurance 10%",
+        "base": "gross",
+        "rate": 0.10,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Sickness Insurance 1.4%",
+        "base": "gross",
+        "rate": 0.014,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Pension Insurance 14%",
+        "base": "gross",
+        "rate": 0.14,
+        "thresholds": [0, 90000]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Disability Insurance 3%",
+        "base": "gross",
+        "rate": 0.03,
+        "thresholds": [0, 90000]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Unemployment Insurance 1%",
+        "base": "gross",
+        "rate": 0.01,
+        "thresholds": [0, 90000]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Accident Insurance 0.8%",
+        "base": "gross",
+        "rate": 0.008,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Guarantee Fund 0.25%",
+        "base": "gross",
+        "rate": 0.0025,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Reserve Fund 4.75%",
+        "base": "gross",
+        "rate": 0.0475,
+        "thresholds": [0, 999999999]
+      }
+    ]
+  }
+}

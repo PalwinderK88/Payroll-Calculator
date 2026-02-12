@@ -1,0 +1,16 @@
+{
+    "country": "Ireland",
+    "currency": "EUR",
+    "tax_year": "2025",
+    "sources": [{ "title": "Revenue 2025" }],
+    "ruleSet": {
+      "parameters": { "personal_allowance": 0 },
+      "bands": [
+        { "type": "income_tax", "name": "PAYE 20%", "base": "taxable", "rate": 0.20, "thresholds": [0, 44000] },
+        { "type": "income_tax", "name": "PAYE 40%", "base": "taxable", "rate": 0.40, "thresholds": [44000, 999999999] },
+        { "type": "employee_contrib", "name": "PRSI EE 4.1% (> €352/wk)", "base": "gross", "rate": 0.041 },
+        { "type": "employer_contrib", "name": "PRSI ER (avg) 11.15%", "base": "gross", "rate": 0.1115 }
+      ]
+    }
+  }
+  

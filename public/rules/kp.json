@@ -1,0 +1,68 @@
+{
+  "country": "North Korea",
+  "currency": "KPW",
+  "tax_year": "2024",
+  "sources": [
+    {
+      "title": "PLACEHOLDER - Update with actual North Korea tax authority data",
+      "url": ""
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 0
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "Income Tax 10%",
+        "base": "taxable",
+        "rate": 0.1,
+        "thresholds": [
+          0,
+          30000
+        ]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 20%",
+        "base": "taxable",
+        "rate": 0.2,
+        "thresholds": [
+          30000,
+          80000
+        ]
+      },
+      {
+        "type": "income_tax",
+        "name": "Income Tax 30%",
+        "base": "taxable",
+        "rate": 0.3,
+        "thresholds": [
+          80000,
+          999999999
+        ]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Social Security (Employee) 7%",
+        "base": "gross",
+        "rate": 0.07,
+        "thresholds": [
+          0,
+          999999999
+        ]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Social Security (Employer) 10%",
+        "base": "gross",
+        "rate": 0.1,
+        "thresholds": [
+          0,
+          999999999
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "country": "Bulgaria",
+  "currency": "BGN",
+  "tax_year": "2024",
+  "sources": [
+    {
+      "title": "NRA - National Revenue Agency 2024",
+      "url": "https://www.nra.bg/en"
+    },
+    {
+      "title": "NOI - National Social Security Institute",
+      "url": "https://www.noi.bg/"
+    }
+  ],
+  "ruleSet": {
+    "parameters": {
+      "personal_allowance": 0
+    },
+    "bands": [
+      {
+        "type": "income_tax",
+        "name": "Flat Income Tax 10%",
+        "base": "taxable",
+        "rate": 0.10,
+        "thresholds": [0, 999999999]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Pension Insurance 11.4%",
+        "base": "gross",
+        "rate": 0.114,
+        "thresholds": [0, 39600]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Health Insurance 3.2%",
+        "base": "gross",
+        "rate": 0.032,
+        "thresholds": [0, 39600]
+      },
+      {
+        "type": "employee_contrib",
+        "name": "Unemployment 0.4%",
+        "base": "gross",
+        "rate": 0.004,
+        "thresholds": [0, 39600]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Pension Insurance 12.8%",
+        "base": "gross",
+        "rate": 0.128,
+        "thresholds": [0, 39600]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Health Insurance 4.8%",
+        "base": "gross",
+        "rate": 0.048,
+        "thresholds": [0, 39600]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Unemployment 0.6%",
+        "base": "gross",
+        "rate": 0.006,
+        "thresholds": [0, 39600]
+      },
+      {
+        "type": "employer_contrib",
+        "name": "Work Accident 0.4-1.1%",
+        "base": "gross",
+        "rate": 0.007,
+        "thresholds": [0, 39600]
+      }
+    ]
+  }
+}
